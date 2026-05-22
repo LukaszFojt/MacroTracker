@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "MacroTracker",
-    "slug": "MacroTracker",
+    "slug": "macrotracker",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -43,6 +43,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "8d782192-cc48-4783-92c5-9715ed6786c3"
+      }
+    },
+    "owner": "lukaszfojt"
   }
 }
